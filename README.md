@@ -1,16 +1,45 @@
-# React + Vite
+# 🌤 Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive weather application built with React and Vite.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔍 Search weather for any city in the world
+- 📍 Auto-detect your current location
+- 🌡️ Toggle between Celsius and Fahrenheit
+- 💧 Humidity, Wind Speed, Feels Like temperature
+- 🕐 Local time of searched city
+- 🌅 Sunrise and Sunset times
+- 📅 5-Day weather forecast
+- 🎨 Dynamic backgrounds based on weather condition
+- 🕐 Recent search history
+- ⚡ Smooth animations and glassmorphism UI
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 18
+- Vite
+- Axios
+- OpenWeather API
+- CSS3 (Glassmorphism)
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+git clone https://github.com/TanyaG18-star/Weather-app.git
+cd Weather-app
+
+### 2. Install dependencies
+npm install
+
+### 3. Get API Key
+Sign up at https://openweathermap.org/api and copy your key
+
+### 4. Create .env file
+VITE_WEATHER_API_KEY=your_api_key_here
+
+### 5. Run the app
+npm run dev
+
+## 👩‍💻 Developer
+Made with ❤️ by Tanya
